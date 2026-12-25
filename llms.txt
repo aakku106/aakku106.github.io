@@ -1,0 +1,28 @@
+# Adarasha Gaihre
+
+> Personal website and portfolio of Adarasha Gaihre (Aakku), a Computer Science student and web developer from Nepal, plus documentation and small projects hosted on this domain.
+
+Base URL: https://www.adarashagaihre.com.np/
+
+The site is a static portfolio built with HTML, CSS/SCSS and vanilla JavaScript. It includes background, portfolio and contact pages, and project sites under the same domain.
+
+## Portfolio
+
+- [About me](pages/about/index.html): Background, skills, experience and interests.
+- [Portfolio](pages/portfolio/index.html): Selected projects and work.
+- [Contact](pages/contact/index.html): Contact details and message form.
+
+## Projects
+
+- [HotEdge documentation](HotEdge/llms.txt): LLM-friendly index for HotEdge, a free, local-only macOS menu bar app that controls volume, brightness, media and apps with MacBook trackpad edge gestures.
+- [HotEdge full documentation](HotEdge/llms-full.txt): Complete HotEdge Markdown documentation in one file.
+- [HotEdge site](HotEdge/): Human-readable HotEdge documentation and download links.
+- [IdeaCatcher](IdeaCatcher/): IdeaCatcher web app.
+- [Object Oriented Programming with C++](cpp_secondSem/): C++ course notes and examples for BSc CSIT second semester.
+- [BSc.CSIT 6th semester notes](BSc.CSIT-6th-sem-notes/): Sixth-semester BSc CSIT study notes.
+- [Addressing modes in 8085 microprocessor](addressing-mode-in-8085-microprocessor/): Notes on 8085 addressing modes.
+
+## Optional
+
+- [Sitemap](sitemap.xml): Canonical URLs for pages and projects on this domain.
+- [GitHub](https://github.com/aakku106): Source code and projects.
