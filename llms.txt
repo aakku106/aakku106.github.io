@@ -20,7 +20,7 @@ The site is a static portfolio built with HTML, CSS/SCSS and vanilla JavaScript.
 - [HotEdge site](HotEdge/): Human-readable HotEdge documentation and download links.
 - [IdeaCatcher](IdeaCatcher/): IdeaCatcher web app.
 - [Object Oriented Programming with C++](cpp_secondSem/): C++ course notes and examples for BSc CSIT second semester.
-- [BSc.CSIT 6th semester notes](BSc.CSIT-6th-sem-notes/): Sixth-semester BSc CSIT study notes.
+- [BSc.CSIT notes](csit/): BSc CSIT study notes (6th semester available; more semesters coming).
 - [Addressing modes in 8085 microprocessor](addressing-mode-in-8085-microprocessor/): Notes on 8085 addressing modes.
 
 ## Optional
